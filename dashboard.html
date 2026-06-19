@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard | AuthHub</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="dashboard-page" data-page="dashboard">
+  <!-- Sidebar navigation for dashboard pages -->
+  <aside class="dashboard-sidebar" aria-label="Sidebar navigation">
+    <div class="sidebar-brand">
+      <h2>AuthHub</h2>
+      <span class="badge">Pro</span>
+    </div>
+
+    <nav class="sidebar-nav">
+      <a href="#" class="sidebar-link active">Overview</a>
+      <a href="#activity" class="sidebar-link">Activity</a>
+      <a href="#reports" class="sidebar-link">Reports</a>
+      <a href="#settings" class="sidebar-link">Settings</a>
+    </nav>
+  </aside>
+
+  <!-- Main dashboard content area -->
+  <main class="dashboard-main">
+    <div class="topbar">
+      <div class="dashboard-heading">
+        <p class="eyebrow">Dashboard</p>
+        <h1>Welcome back, <span id="dashboard-user-name">User</span></h1>
+      </div>
+
+      <div class="topbar-actions">
+        <div class="search-field">
+          <span>🔍</span>
+          <input type="search" placeholder="Search activity" aria-label="Search" />
+        </div>
+
+        <div class="profile-chip">
+          <span class="profile-dot"></span>
+          <div class="profile-info">
+            <strong>Admin</strong>
+            <span>Online</span>
+          </div>
+          <button id="logout-button" class="btn btn-soft">Logout</button>
+        </div>
+      </div>
+    </div>
+
+    <section class="dashboard-grid" aria-label="Key metrics">
+      <article class="dashboard-card">
+        <span>Total Users</span>
+        <h3 id="dashboard-total-users">0</h3>
+      </article>
+      <article class="dashboard-card">
+        <span>Revenue</span>
+        <h3 id="dashboard-revenue">$0</h3>
+      </article>
+      <article class="dashboard-card">
+        <span>Orders</span>
+        <h3 id="dashboard-orders">0</h3>
+      </article>
+      <article class="dashboard-card">
+        <span>Tasks</span>
+        <h3 id="dashboard-tasks">0</h3>
+      </article>
+    </section>
+
+    <!-- Recent activity panel -->
+    <section class="activity-panel" id="activity" aria-labelledby="activity-title">
+      <div class="activity-header">
+        <div>
+          <p class="eyebrow">Activity</p>
+          <h2 id="activity-title">Recent activity</h2>
+        </div>
+        <div class="dashboard-action">
+          <button class="btn btn-soft">Add note</button>
+          <button class="btn btn-primary">New report</button>
+        </div>
+      </div>
+
+      <div class="dashboard-card">
+        <table class="activity-table">
+          <thead>
+            <tr>
+              <th>User</th>
+              <th>Action</th>
+              <th>Status</th>
+              <th>Date</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>demo@authhub.com</td>
+              <td>Signed in from Chrome</td>
+              <td><span class="activity-tag">Successful</span></td>
+              <td>Today, 9:12 AM</td>
+            </tr>
+            <tr>
+              <td>jane.doe@example.com</td>
+              <td>Updated profile settings</td>
+              <td><span class="activity-tag">Completed</span></td>
+              <td>Yesterday</td>
+            </tr>
+            <tr>
+              <td>mark@workmail.com</td>
+              <td>Created a new team invite</td>
+              <td><span class="activity-tag">Pending</span></td>
+              <td>2 days ago</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="dashboard-content" id="reports" aria-labelledby="reports-title">
+      <div class="activity-header">
+        <div>
+          <p class="eyebrow">Quick actions</p>
+          <h2 id="reports-title">Take action</h2>
+        </div>
+      </div>
+
+      <div class="quick-actions">
+        <div class="quick-action">
+          <span>📨</span>
+          <div>
+            <strong>Send invite</strong>
+            <p>Invite new collaborators to your account.</p>
+          </div>
+        </div>
+        <div class="quick-action">
+          <span>📊</span>
+          <div>
+            <strong>Review metrics</strong>
+            <p>Check your latest dashboard insights.</p>
+          </div>
+        </div>
+        <div class="quick-action">
+          <span>⚙️</span>
+          <div>
+            <strong>Update settings</strong>
+            <p>Manage account preferences and security.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

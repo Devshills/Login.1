@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login | AuthHub</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="auth-page" data-page="login">
+  <main>
+    <!-- Login card section -->
+    <section class="auth-card" aria-labelledby="login-title">
+      <div class="auth-header">
+        <h2 id="login-title">Welcome back</h2>
+        <p>Sign in to access your dashboard and manage your workspace effortlessly.</p>
+      </div>
+
+      <div id="login-message" aria-live="polite"></div>
+
+      <!-- Login form with validation and social auth buttons -->
+      <form id="login-form" novalidate>
+        <div class="form-group">
+          <label for="login-email">Email address</label>
+          <input id="login-email" name="email" type="email" placeholder="you@example.com" required autocomplete="username" />
+        </div>
+
+        <div class="form-group password-field">
+          <label for="login-password">Password</label>
+          <input id="login-password" name="password" type="password" placeholder="Enter your password" required autocomplete="current-password" />
+          <button type="button" class="toggle-password" aria-label="Toggle password visibility">Show</button>
+        </div>
+
+        <div class="checkbox-row">
+          <label class="checkbox-label">
+            <input id="remember-me" name="remember" type="checkbox" />
+            Remember me
+          </label>
+          <a href="#" class="text-link">Forgot password?</a>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Login</button>
+
+        <div class="social-actions">
+          <button type="button" class="social-button">
+            <span class="social-icon">G</span>
+            Continue with Google
+          </button>
+          <button type="button" class="social-button">
+            <span class="social-icon">GH</span>
+            Continue with GitHub
+          </button>
+        </div>
+
+        <p class="auth-footer">
+          New to AuthHub? <a href="register.html">Create an account</a>
+        </p>
+      </form>
+    </section>
+  </main>
+  <script src="js/script.js"></script>
+</body>
+</html>
